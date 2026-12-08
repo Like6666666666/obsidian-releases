@@ -79756,5 +79756,12 @@
     "author": "Kartik Jangid",
     "description": "A local-first note board with Markdown notes, checklists, labels, reminders, attachments and whiteboards. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "siebengestirn/my-board"
+  },
+  {
+    "id": "ob-web-clipper",
+    "name": "Web Clipper",
+    "author": "Li Yuchen",
+    "description": "Clip articles, Zhihu, WeChat, forums and blogs into Markdown with site-specific rules, Readability fallback, local image download and batch queue.",
+    "repo": "Like6666666666/obsidian-web-clipper"
   }
 ]
