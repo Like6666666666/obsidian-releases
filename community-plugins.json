@@ -79756,5 +79756,12 @@
     "author": "Kartik Jangid",
     "description": "A local-first note board with Markdown notes, checklists, labels, reminders, attachments and whiteboards. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "siebengestirn/my-board"
+  },
+  {
+    "id": "ob-office-hub",
+    "name": "Office Hub",
+    "author": "Li Yuchen",
+    "description": "One panel in the sidebar plus right-click menus on .md and .canvas files: templates, web clipping, code snippets, and canvas-to-outline conversion.",
+    "repo": "Like6666666666/obsidian-office-hub"
   }
 ]
